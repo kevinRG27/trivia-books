@@ -8,6 +8,7 @@ int scoreForAnswer({
   required int remainingMs,
   required int totalMs,
   required int streakAfterAnswer,
+  double multiplier = 1,
 }) {
   if (!correct || totalMs <= 0) {
     return 0;
@@ -17,5 +18,5 @@ int scoreForAnswer({
   final streakBonus = streakAfterAnswer > 1
       ? (streakAfterAnswer - 1) * kStreakBonus
       : 0;
-  return kBasePoints + speedBonus + streakBonus;
+  return ((kBasePoints + speedBonus + streakBonus) * multiplier).round();
 }

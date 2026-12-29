@@ -74,6 +74,8 @@ class Book {
   final String background;
   final List<Question> questions;
 
+  String get cover => 'assets/covers/$id.jpg';
+
   factory Book.fromJson(Map<String, dynamic> json) {
     final rawQuestions = json['questions'];
     if (rawQuestions is! List) {

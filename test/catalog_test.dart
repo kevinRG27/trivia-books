@@ -53,6 +53,7 @@ void main() {
       expect(author.background, startsWith('assets/backgrounds/'));
       for (final book in author.books) {
         expect(book.background, startsWith('assets/backgrounds/'));
+        expect(book.cover, 'assets/covers/${book.id}.jpg');
         expect(book.questions.length, inInclusiveRange(8, 10));
         final types = book.questions.map((question) => question.type).toSet();
         expect(types, containsAll(QuestionType.values));

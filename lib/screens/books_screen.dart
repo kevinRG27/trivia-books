@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:trivia_books/data/catalog_repository.dart';
-import 'package:trivia_books/data/score_store.dart';
 import 'package:trivia_books/models/catalog.dart';
-import 'package:trivia_books/screens/quiz_screen.dart';
+import 'package:trivia_books/screens/briefing_screen.dart';
 import 'package:trivia_books/theme.dart';
+import 'package:trivia_books/widgets/book_cover.dart';
 import 'package:trivia_books/widgets/scene_backdrop.dart';
 
 class BooksScreen extends StatefulWidget {
@@ -42,17 +42,18 @@ class _BooksScreenState extends State<BooksScreen> {
                 setState(() => _background = book.background);
                 Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => QuizScreen(
+                    builder: (_) => BriefingScreen(
                       author: widget.author,
                       book: book,
                       repository: widget.repository,
-                      scoreStore: ScoreStore(),
                     ),
                   ),
                 );
               },
               child: Row(
                 children: [
+                  BookCover(asset: book.cover, width: 48, height: 72),
+                  const SizedBox(width: 12),
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,

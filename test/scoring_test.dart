@@ -46,4 +46,21 @@ void main() {
     );
     expect(third, first + 2 * kStreakBonus);
   });
+
+  test('lightning mode multiplies the score', () {
+    final classic = scoreForAnswer(
+      correct: true,
+      remainingMs: 0,
+      totalMs: 15000,
+      streakAfterAnswer: 1,
+    );
+    final lightning = scoreForAnswer(
+      correct: true,
+      remainingMs: 0,
+      totalMs: 8000,
+      streakAfterAnswer: 1,
+      multiplier: 1.5,
+    );
+    expect(lightning, (classic * 1.5).round());
+  });
 }
