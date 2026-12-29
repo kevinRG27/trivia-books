@@ -1,0 +1,1749 @@
+{
+  "authors": [
+    {
+      "id": "ggm",
+      "name": "Gabriel García Márquez",
+      "country": "Colombia",
+      "background": "assets/backgrounds/ggm.jpg",
+      "books": [
+        {
+          "id": "cien-anos",
+          "title": "Cien años de soledad",
+          "year": 1967,
+          "background": "assets/backgrounds/cien-anos.jpg",
+          "questions": [
+            {
+              "id": "cien-1",
+              "type": "multiple",
+              "prompt": "¿Cómo se llama el pueblo donde transcurre la novela?",
+              "options": [
+                "Macondo",
+                "Comala",
+                "Santa María",
+                "Yoknapatawpha"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "cien-2",
+              "type": "boolean",
+              "prompt": "José Arcadio Buendía funda Macondo junto con Úrsula Iguarán.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "cien-3",
+              "type": "complete",
+              "prompt": "El coronel Aureliano Buendía fabricaba ____ de oro.",
+              "answer": "pescaditos",
+              "acceptedAnswers": [
+                "pescaditos de oro",
+                "pececitos"
+              ]
+            },
+            {
+              "id": "cien-4",
+              "type": "multi",
+              "prompt": "Selecciona personajes de la familia Buendía.",
+              "options": [
+                "Úrsula Iguarán",
+                "Remedios, la bella",
+                "Horacio Oliveira",
+                "Aureliano Buendía"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "id": "cien-5",
+              "type": "multiple",
+              "prompt": "¿Qué fenómeno castiga a Macondo durante casi cinco años?",
+              "options": [
+                "Una lluvia incesante",
+                "Una sequía total",
+                "Una nevada permanente",
+                "Un huracán continuo"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "cien-6",
+              "type": "boolean",
+              "prompt": "Melquíades lleva a Macondo el cinematógrafo como gran invento.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "cien-7",
+              "type": "complete",
+              "prompt": "La matriarca que sostiene a la familia se llama Úrsula ____.",
+              "answer": "Iguarán",
+              "acceptedAnswers": [
+                "Iguaran"
+              ]
+            },
+            {
+              "id": "cien-8",
+              "type": "multi",
+              "prompt": "Selecciona hechos de la novela.",
+              "options": [
+                "Remedios asciende al cielo",
+                "Macondo es un puerto de Noruega",
+                "Hay pergaminos de Melquíades",
+                "El coronel firma 32 guerras"
+              ],
+              "correctIndexes": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "amor-colera",
+          "title": "El amor en los tiempos del cólera",
+          "year": 1985,
+          "background": "assets/backgrounds/amor-colera.jpg",
+          "questions": [
+            {
+              "id": "amor-1",
+              "type": "multiple",
+              "prompt": "¿Quién espera más de cincuenta años para declarar su amor a Fermina Daza?",
+              "options": [
+                "Florentino Ariza",
+                "Juvenal Urbino",
+                "Lotario Thugut",
+                "Jeremiah de Saint-Amour"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "amor-2",
+              "type": "boolean",
+              "prompt": "Fermina Daza se casa en su juventud con el doctor Juvenal Urbino.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "amor-3",
+              "type": "complete",
+              "prompt": "Florentino trabaja durante décadas en la compañía ____ del Caribe.",
+              "answer": "fluvial",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "amor-4",
+              "type": "multi",
+              "prompt": "Selecciona oficios o roles de Florentino.",
+              "options": [
+                "Telegrafista",
+                "Médico rural",
+                "Escribiente",
+                "Capitán de puerto"
+              ],
+              "correctIndexes": [
+                0,
+                2
+              ]
+            },
+            {
+              "id": "amor-5",
+              "type": "multiple",
+              "prompt": "¿Qué enfermedad funciona como metáfora del amor?",
+              "options": [
+                "El cólera",
+                "La malaria",
+                "La tuberculosis",
+                "La fiebre amarilla"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "amor-6",
+              "type": "boolean",
+              "prompt": "Juvenal Urbino muere al caer de una escalera mientras intenta atrapar un loro.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "amor-7",
+              "type": "complete",
+              "prompt": "Al final, el barco iza la bandera del ____ para navegar sin escalas.",
+              "answer": "cólera",
+              "acceptedAnswers": [
+                "colera"
+              ]
+            },
+            {
+              "id": "amor-8",
+              "type": "multi",
+              "prompt": "Selecciona elementos de la historia.",
+              "options": [
+                "Una espera amorosa de décadas",
+                "Un viaje fluvial",
+                "Un duelo medieval",
+                "El Caribe colombiano"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allende",
+      "name": "Isabel Allende",
+      "country": "Chile",
+      "background": "assets/backgrounds/allende.jpg",
+      "books": [
+        {
+          "id": "casa-espiritus",
+          "title": "La casa de los espíritus",
+          "year": 1982,
+          "background": "assets/backgrounds/casa-espiritus.jpg",
+          "questions": [
+            {
+              "id": "casa-1",
+              "type": "multiple",
+              "prompt": "¿Cómo se llama el patriarca de la familia Trueba?",
+              "options": [
+                "Esteban Trueba",
+                "Jaime Trueba",
+                "Nicolás Trueba",
+                "Pedro Tercero García"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "casa-2",
+              "type": "boolean",
+              "prompt": "Clara puede hablar con espíritus y mover objetos.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "casa-3",
+              "type": "complete",
+              "prompt": "La hija de Esteban y Clara se llama ____.",
+              "answer": "Blanca",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "casa-4",
+              "type": "multi",
+              "prompt": "Selecciona mujeres de la saga Trueba.",
+              "options": [
+                "Clara",
+                "Blanca",
+                "Alba",
+                "La Maga"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "casa-5",
+              "type": "multiple",
+              "prompt": "¿Qué fundo administra Esteban Trueba?",
+              "options": [
+                "Las Tres Marías",
+                "La Hacienda Grande",
+                "El Paraíso",
+                "Santa Clara"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "casa-6",
+              "type": "boolean",
+              "prompt": "Isabel Allende nació en Perú.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "casa-7",
+              "type": "complete",
+              "prompt": "Alba es la ____ de Clara.",
+              "answer": "nieta",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "casa-8",
+              "type": "multi",
+              "prompt": "Selecciona hechos del final de la novela.",
+              "options": [
+                "Ocurre un golpe militar",
+                "Alba sufre prisión",
+                "Macondo se inunda",
+                "Esteban enfrenta las consecuencias de su poder"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borges",
+      "name": "Jorge Luis Borges",
+      "country": "Argentina",
+      "background": "assets/backgrounds/borges.jpg",
+      "books": [
+        {
+          "id": "ficciones",
+          "title": "Ficciones",
+          "year": 1944,
+          "background": "assets/backgrounds/ficciones.jpg",
+          "questions": [
+            {
+              "id": "fic-1",
+              "type": "multiple",
+              "prompt": "¿En qué cuento un hombre reescribe el Quijote palabra por palabra?",
+              "options": [
+                "Pierre Menard, autor del Quijote",
+                "Tlön, Uqbar, Orbis Tertius",
+                "El Sur",
+                "La muerte y la brújula"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "fic-2",
+              "type": "boolean",
+              "prompt": "Tlön es un mundo inventado que aparece en Ficciones.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "fic-3",
+              "type": "complete",
+              "prompt": "La biblioteca infinita del relato célebre es la biblioteca de ____.",
+              "answer": "Babel",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "fic-4",
+              "type": "multi",
+              "prompt": "Selecciona temas recurrentes de Ficciones.",
+              "options": [
+                "Laberintos",
+                "Infinitos",
+                "Recetas de cocina",
+                "Mundos posibles"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "id": "fic-5",
+              "type": "multiple",
+              "prompt": "¿Quién persigue crímenes ligados a letras del Nombre?",
+              "options": [
+                "Erik Lönnrot",
+                "Scharlach",
+                "Treviranus",
+                "Dunraven"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "fic-6",
+              "type": "boolean",
+              "prompt": "Borges nació en Montevideo.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "fic-7",
+              "type": "complete",
+              "prompt": "El jardín de senderos que se bifurcan es un laberinto ____.",
+              "answer": "temporal",
+              "acceptedAnswers": [
+                "del tiempo"
+              ]
+            },
+            {
+              "id": "fic-8",
+              "type": "multi",
+              "prompt": "Selecciona relatos de Ficciones.",
+              "options": [
+                "El Sur",
+                "La muerte y la brújula",
+                "Emma Zunz",
+                "Tlön, Uqbar, Orbis Tertius"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aleph",
+          "title": "El Aleph",
+          "year": 1949,
+          "background": "assets/backgrounds/aleph.jpg",
+          "questions": [
+            {
+              "id": "aleph-1",
+              "type": "multiple",
+              "prompt": "¿Dónde encuentra el narrador el Aleph?",
+              "options": [
+                "En el sótano de una casa de Buenos Aires",
+                "En una biblioteca de París",
+                "En el desierto",
+                "En un barco"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "aleph-2",
+              "type": "boolean",
+              "prompt": "Carlos Argentino Daneri es el dueño de la casa donde está el Aleph.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "aleph-3",
+              "type": "complete",
+              "prompt": "La mujer muerta que obsesiona al narrador se llama Beatriz ____.",
+              "answer": "Viterbo",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "aleph-4",
+              "type": "multi",
+              "prompt": "Selecciona relatos de El Aleph.",
+              "options": [
+                "Emma Zunz",
+                "La casa de Asterión",
+                "Rayuela",
+                "El muerto"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "id": "aleph-5",
+              "type": "multiple",
+              "prompt": "¿Qué ve el narrador al contemplar el Aleph?",
+              "options": [
+                "Todos los lugares del mundo al mismo tiempo",
+                "Solo el pasado de Beatriz",
+                "Un mapa de Argentina",
+                "El rostro de Daneri"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "aleph-6",
+              "type": "boolean",
+              "prompt": "Asterión es el minotauro.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "aleph-7",
+              "type": "complete",
+              "prompt": "Al final, la casa de Daneri será ____.",
+              "answer": "demolida",
+              "acceptedAnswers": [
+                "derribada"
+              ]
+            },
+            {
+              "id": "aleph-8",
+              "type": "multi",
+              "prompt": "Selecciona ideas asociadas al Aleph.",
+              "options": [
+                "Un punto que contiene el todo",
+                "La primera letra de un alfabeto sagrado",
+                "Un barco ballenero",
+                "Una visión simultánea del universo"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cortazar",
+      "name": "Julio Cortázar",
+      "country": "Argentina",
+      "background": "assets/backgrounds/cortazar.jpg",
+      "books": [
+        {
+          "id": "rayuela",
+          "title": "Rayuela",
+          "year": 1963,
+          "background": "assets/backgrounds/rayuela.jpg",
+          "questions": [
+            {
+              "id": "ray-1",
+              "type": "multiple",
+              "prompt": "¿Cómo se llama el protagonista de Rayuela?",
+              "options": [
+                "Horacio Oliveira",
+                "Traveler",
+                "Morelli",
+                "Gregorovius"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "ray-2",
+              "type": "boolean",
+              "prompt": "La Maga es el apodo de la mujer que Oliveira busca en París.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "ray-3",
+              "type": "complete",
+              "prompt": "La novela se divide principalmente entre París y ____.",
+              "answer": "Buenos Aires",
+              "acceptedAnswers": [
+                "Buenos Aires"
+              ]
+            },
+            {
+              "id": "ray-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos de Rayuela.",
+              "options": [
+                "Club de la Serpiente",
+                "Tablero de dirección",
+                "Cementerio de libros olvidados",
+                "Morelli"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "id": "ray-5",
+              "type": "multiple",
+              "prompt": "¿Qué propone el Tablero de dirección?",
+              "options": [
+                "Leer los capítulos en un orden no lineal",
+                "Leer solo el final",
+                "Saltar todos los diálogos",
+                "Leer en voz alta"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "ray-6",
+              "type": "boolean",
+              "prompt": "El título viene del juego infantil de la rayuela.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "ray-7",
+              "type": "complete",
+              "prompt": "Al volver a Buenos Aires, Oliveira trabaja en un circo y luego en un ____.",
+              "answer": "manicomio",
+              "acceptedAnswers": [
+                "asilo"
+              ]
+            },
+            {
+              "id": "ray-8",
+              "type": "multi",
+              "prompt": "Selecciona personajes de la novela.",
+              "options": [
+                "Oliveira",
+                "Talita",
+                "Traveler",
+                "Daniel Sempere"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vargas",
+      "name": "Mario Vargas Llosa",
+      "country": "Perú",
+      "background": "assets/backgrounds/vargas.jpg",
+      "books": [
+        {
+          "id": "ciudad-perros",
+          "title": "La ciudad y los perros",
+          "year": 1963,
+          "background": "assets/backgrounds/ciudad-perros.jpg",
+          "questions": [
+            {
+              "id": "perros-1",
+              "type": "multiple",
+              "prompt": "¿En qué institución transcurre la novela?",
+              "options": [
+                "El Colegio Militar Leoncio Prado",
+                "La Escuela Naval",
+                "Un internado jesuita",
+                "La Universidad de San Marcos"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "perros-2",
+              "type": "boolean",
+              "prompt": "Ricardo Arana recibe el apodo de el Esclavo.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "perros-3",
+              "type": "complete",
+              "prompt": "El líder del Círculo es conocido como el ____.",
+              "answer": "Jaguar",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "perros-4",
+              "type": "multi",
+              "prompt": "Selecciona apodos de cadetes.",
+              "options": [
+                "El Esclavo",
+                "El Jaguar",
+                "El Poeta",
+                "La Maga"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "perros-5",
+              "type": "multiple",
+              "prompt": "¿Qué hurto desencadena el conflicto central?",
+              "options": [
+                "El robo de un examen de química",
+                "El robo de un fusil",
+                "El robo de dinero del rancho",
+                "El robo de cartas"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "perros-6",
+              "type": "boolean",
+              "prompt": "La novela se ambienta en Cusco.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "perros-7",
+              "type": "complete",
+              "prompt": "Alberto, el Poeta, escribe novelitas ____ para sus compañeros.",
+              "answer": "eróticas",
+              "acceptedAnswers": [
+                "eroticas"
+              ]
+            },
+            {
+              "id": "perros-8",
+              "type": "multi",
+              "prompt": "Selecciona hechos de la novela.",
+              "options": [
+                "Muere el Esclavo",
+                "Hay un código de silencio",
+                "Macondo se funda",
+                "Lima es el escenario urbano"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neruda",
+      "name": "Pablo Neruda",
+      "country": "Chile",
+      "background": "assets/backgrounds/neruda.jpg",
+      "books": [
+        {
+          "id": "veinte-poemas",
+          "title": "Veinte poemas de amor y una canción desesperada",
+          "year": 1924,
+          "background": "assets/backgrounds/veinte-poemas.jpg",
+          "questions": [
+            {
+              "id": "neruda-1",
+              "type": "multiple",
+              "prompt": "¿A qué edad publicó Neruda este libro?",
+              "options": [
+                "19 años",
+                "25 años",
+                "30 años",
+                "16 años"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "neruda-2",
+              "type": "boolean",
+              "prompt": "El verdadero nombre de Neruda era Ricardo Eliécer Neftalí Reyes Basoalto.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "neruda-3",
+              "type": "complete",
+              "prompt": "Neruda nació en la ciudad chilena de ____.",
+              "answer": "Parral",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "neruda-4",
+              "type": "multi",
+              "prompt": "Selecciona rasgos del libro.",
+              "options": [
+                "Poemas de amor",
+                "Una canción desesperada",
+                "Un tratado de química",
+                "Tono de pérdida amorosa"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "id": "neruda-5",
+              "type": "multiple",
+              "prompt": "¿Qué premio Nobel recibió Neruda en 1971?",
+              "options": [
+                "Literatura",
+                "Paz",
+                "Química",
+                "Física"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "neruda-6",
+              "type": "boolean",
+              "prompt": "La Canción desesperada celebra una victoria militar.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "neruda-7",
+              "type": "complete",
+              "prompt": "El libro reúne veinte poemas de amor y una canción ____.",
+              "answer": "desesperada",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "neruda-8",
+              "type": "multi",
+              "prompt": "Selecciona imágenes frecuentes en estos poemas.",
+              "options": [
+                "La noche",
+                "El mar",
+                "Rascacielos de Manhattan",
+                "El cuerpo amado"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zafon",
+      "name": "Carlos Ruiz Zafón",
+      "country": "España",
+      "background": "assets/backgrounds/zafon.jpg",
+      "books": [
+        {
+          "id": "principe-niebla",
+          "title": "El príncipe de la niebla",
+          "year": 1993,
+          "background": "assets/backgrounds/principe-niebla.jpg",
+          "questions": [
+            {
+              "id": "niebla-1",
+              "type": "multiple",
+              "prompt": "¿En qué tipo de lugar se instala la familia al inicio?",
+              "options": [
+                "Un pueblo costero",
+                "Una capital europea",
+                "Un desierto",
+                "Una estación espacial"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "niebla-2",
+              "type": "boolean",
+              "prompt": "Este libro abre la llamada Trilogía de la niebla.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "niebla-3",
+              "type": "complete",
+              "prompt": "El título habla de un príncipe de la ____.",
+              "answer": "niebla",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "niebla-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos típicos de esta novela juvenil.",
+              "options": [
+                "Misterio",
+                "Costa",
+                "Niebla",
+                "Manual de química"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "niebla-5",
+              "type": "multiple",
+              "prompt": "¿Qué premio recibió esta primera novela?",
+              "options": [
+                "El premio Edebé",
+                "El Nobel",
+                "El Cervantes",
+                "El Planeta de adultos"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "niebla-6",
+              "type": "boolean",
+              "prompt": "La historia ocurre en el Macondo de García Márquez.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "niebla-7",
+              "type": "complete",
+              "prompt": "Zafón publicó esta novela en ____.",
+              "answer": "1993",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "niebla-8",
+              "type": "multi",
+              "prompt": "Selecciona libros de la Trilogía de la niebla.",
+              "options": [
+                "El príncipe de la niebla",
+                "El palacio de la medianoche",
+                "Las luces de septiembre",
+                "Rayuela"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "palacio-medianoche",
+          "title": "El palacio de la medianoche",
+          "year": 1994,
+          "background": "assets/backgrounds/palacio-medianoche.jpg",
+          "questions": [
+            {
+              "id": "palacio-1",
+              "type": "multiple",
+              "prompt": "¿A qué ciclo juvenil pertenece este libro?",
+              "options": [
+                "La Trilogía de la niebla",
+                "El cementerio de los libros olvidados",
+                "Ficciones",
+                "Rayuela"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "palacio-2",
+              "type": "boolean",
+              "prompt": "Es la segunda novela de Carlos Ruiz Zafón.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "palacio-3",
+              "type": "complete",
+              "prompt": "El título menciona un palacio de la ____.",
+              "answer": "medianoche",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "palacio-4",
+              "type": "multi",
+              "prompt": "Selecciona rasgos de la novela.",
+              "options": [
+                "Aventura",
+                "Misterio",
+                "Ambientación exótica",
+                "Manual escolar"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "palacio-5",
+              "type": "multiple",
+              "prompt": "¿En qué año se publicó?",
+              "options": [
+                "1994",
+                "2001",
+                "1982",
+                "2016"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "palacio-6",
+              "type": "boolean",
+              "prompt": "El protagonista es Daniel Sempere.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "palacio-7",
+              "type": "complete",
+              "prompt": "El autor de este libro es Carlos Ruiz ____.",
+              "answer": "Zafón",
+              "acceptedAnswers": [
+                "Zafon"
+              ]
+            },
+            {
+              "id": "palacio-8",
+              "type": "multi",
+              "prompt": "Selecciona libros juveniles de Zafón.",
+              "options": [
+                "Marina",
+                "El palacio de la medianoche",
+                "El Aleph",
+                "El príncipe de la niebla"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "luces-septiembre",
+          "title": "Las luces de septiembre",
+          "year": 1995,
+          "background": "assets/backgrounds/luces-septiembre.jpg",
+          "questions": [
+            {
+              "id": "luces-1",
+              "type": "multiple",
+              "prompt": "¿Qué cierra este libro dentro de la obra juvenil de Zafón?",
+              "options": [
+                "La Trilogía de la niebla",
+                "La tetralogía del cementerio",
+                "Ficciones",
+                "Cien años de soledad"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "luces-2",
+              "type": "boolean",
+              "prompt": "Las luces de septiembre se publicó en 1995.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "luces-3",
+              "type": "complete",
+              "prompt": "El título habla de las luces de ____.",
+              "answer": "septiembre",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "luces-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos de atmósfera de esta novela.",
+              "options": [
+                "Costa",
+                "Misterio",
+                "Aislamiento",
+                "Recetario"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "luces-5",
+              "type": "multiple",
+              "prompt": "¿En qué idioma se escribió originalmente?",
+              "options": [
+                "Español",
+                "Inglés",
+                "Francés",
+                "Catalán únicamente"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "luces-6",
+              "type": "boolean",
+              "prompt": "Es el último libro de la saga del cementerio de los libros olvidados.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "luces-7",
+              "type": "complete",
+              "prompt": "Junto con El príncipe de la niebla y El palacio de la medianoche forma la trilogía de la ____.",
+              "answer": "niebla",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "luces-8",
+              "type": "multi",
+              "prompt": "Selecciona novelas juveniles de Zafón.",
+              "options": [
+                "Las luces de septiembre",
+                "Marina",
+                "La ciudad de vapor",
+                "El príncipe de la niebla"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "marina",
+          "title": "Marina",
+          "year": 1999,
+          "background": "assets/backgrounds/marina.jpg",
+          "questions": [
+            {
+              "id": "marina-1",
+              "type": "multiple",
+              "prompt": "¿Cómo se llama la muchacha que da título a la novela?",
+              "options": [
+                "Marina",
+                "Bea",
+                "Clara",
+                "Alicia"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "marina-2",
+              "type": "boolean",
+              "prompt": "Marina es una novela juvenil publicada antes de La sombra del viento.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "marina-3",
+              "type": "complete",
+              "prompt": "La historia transcurre en la Barcelona de finales de los años ____.",
+              "answer": "setenta",
+              "acceptedAnswers": [
+                "70"
+              ]
+            },
+            {
+              "id": "marina-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos de Marina.",
+              "options": [
+                "Misterio gótico",
+                "Barcelona",
+                "Una estación o entorno abandonado",
+                "Macondo"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "marina-5",
+              "type": "multiple",
+              "prompt": "¿Quién es el narrador adolescente?",
+              "options": [
+                "Óscar Drai",
+                "Daniel Sempere",
+                "David Martín",
+                "Fermín Romero"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "marina-6",
+              "type": "boolean",
+              "prompt": "Marina forma parte de la tetralogía adulta del cementerio.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "marina-7",
+              "type": "complete",
+              "prompt": "El apellido del narrador es ____.",
+              "answer": "Drai",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "marina-8",
+              "type": "multi",
+              "prompt": "Selecciona libros de Zafón anteriores a 2001.",
+              "options": [
+                "Marina",
+                "El príncipe de la niebla",
+                "Las luces de septiembre",
+                "El laberinto de los espíritus"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sombra-viento",
+          "title": "La sombra del viento",
+          "year": 2001,
+          "background": "assets/backgrounds/sombra-viento.jpg",
+          "questions": [
+            {
+              "id": "sombra-1",
+              "type": "multiple",
+              "prompt": "¿Cómo se llama el niño que descubre un libro de Julián Carax?",
+              "options": [
+                "Daniel Sempere",
+                "David Martín",
+                "Fermín Romero de Torres",
+                "Óscar Drai"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "sombra-2",
+              "type": "boolean",
+              "prompt": "El Cementerio de los Libros Olvidados aparece en esta novela.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "sombra-3",
+              "type": "complete",
+              "prompt": "El autor maldito que Daniel intenta salvar se llama Julián ____.",
+              "answer": "Carax",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "sombra-4",
+              "type": "multi",
+              "prompt": "Selecciona personajes de La sombra del viento.",
+              "options": [
+                "Daniel Sempere",
+                "Fermín Romero de Torres",
+                "Bea",
+                "Horacio Oliveira"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "sombra-5",
+              "type": "multiple",
+              "prompt": "¿En qué ciudad transcurre principalmente la novela?",
+              "options": [
+                "Barcelona",
+                "Madrid",
+                "París",
+                "Buenos Aires"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "sombra-6",
+              "type": "boolean",
+              "prompt": "Laín Coubert es una figura amenazante ligada a la destrucción de libros.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "sombra-7",
+              "type": "complete",
+              "prompt": "La librería de la familia es la de los ____.",
+              "answer": "Sempere",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "sombra-8",
+              "type": "multi",
+              "prompt": "Selecciona libros de la tetralogía adulta.",
+              "options": [
+                "La sombra del viento",
+                "El juego del ángel",
+                "El prisionero del cielo",
+                "Marina"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "juego-angel",
+          "title": "El juego del ángel",
+          "year": 2008,
+          "background": "assets/backgrounds/juego-angel.jpg",
+          "questions": [
+            {
+              "id": "juego-1",
+              "type": "multiple",
+              "prompt": "¿Quién es el protagonista escritor de esta novela?",
+              "options": [
+                "David Martín",
+                "Daniel Sempere",
+                "Julián Carax",
+                "Óscar Drai"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "juego-2",
+              "type": "boolean",
+              "prompt": "El juego del ángel es una precuela ambientada en la Barcelona de entreguerras.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "juego-3",
+              "type": "complete",
+              "prompt": "El protagonista se llama David ____.",
+              "answer": "Martín",
+              "acceptedAnswers": [
+                "Martin"
+              ]
+            },
+            {
+              "id": "juego-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos de la novela.",
+              "options": [
+                "Un pacto editorial inquietante",
+                "Barcelona",
+                "David Martín",
+                "Macondo"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "juego-5",
+              "type": "multiple",
+              "prompt": "¿En qué año se publicó?",
+              "options": [
+                "2008",
+                "2001",
+                "1993",
+                "2020"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "juego-6",
+              "type": "boolean",
+              "prompt": "La historia ocurre en el colegio Leoncio Prado.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "juego-7",
+              "type": "complete",
+              "prompt": "Esta novela pertenece a la saga El cementerio de los libros ____.",
+              "answer": "olvidados",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "juego-8",
+              "type": "multi",
+              "prompt": "Selecciona oficios o roles de David Martín.",
+              "options": [
+                "Escritor",
+                "Autor de folletines",
+                "Cadete militar",
+                "Habitante de Barcelona"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prisionero-cielo",
+          "title": "El prisionero del cielo",
+          "year": 2011,
+          "background": "assets/backgrounds/prisionero-cielo.jpg",
+          "questions": [
+            {
+              "id": "prisionero-1",
+              "type": "multiple",
+              "prompt": "¿Qué personaje vuelve al centro de la historia?",
+              "options": [
+                "Daniel Sempere",
+                "David Martín únicamente",
+                "Horacio Oliveira",
+                "Aureliano Buendía"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "prisionero-2",
+              "type": "boolean",
+              "prompt": "La novela retoma secretos de la posguerra en Barcelona.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "prisionero-3",
+              "type": "complete",
+              "prompt": "El título habla de un prisionero del ____.",
+              "answer": "cielo",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "prisionero-4",
+              "type": "multi",
+              "prompt": "Selecciona elementos de la novela.",
+              "options": [
+                "Fermín",
+                "Daniel Sempere",
+                "Barcelona",
+                "Macondo"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "prisionero-5",
+              "type": "multiple",
+              "prompt": "¿En qué año se publicó?",
+              "options": [
+                "2011",
+                "1999",
+                "1924",
+                "1985"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "prisionero-6",
+              "type": "boolean",
+              "prompt": "Es el primer libro juvenil de Zafón.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "prisionero-7",
+              "type": "complete",
+              "prompt": "Forma parte de la tetralogía El cementerio de los libros ____.",
+              "answer": "olvidados",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "prisionero-8",
+              "type": "multi",
+              "prompt": "Selecciona libros posteriores a La sombra del viento.",
+              "options": [
+                "El juego del ángel",
+                "El prisionero del cielo",
+                "El laberinto de los espíritus",
+                "Marina"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laberinto-espiritus",
+          "title": "El laberinto de los espíritus",
+          "year": 2016,
+          "background": "assets/backgrounds/laberinto-espiritus.jpg",
+          "questions": [
+            {
+              "id": "laberinto-1",
+              "type": "multiple",
+              "prompt": "¿Qué cierra esta novela dentro de la obra adulta de Zafón?",
+              "options": [
+                "La tetralogía del cementerio",
+                "La trilogía de la niebla",
+                "Ficciones",
+                "Rayuela"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "laberinto-2",
+              "type": "boolean",
+              "prompt": "Alicia Gris es una figura central de esta novela.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "laberinto-3",
+              "type": "complete",
+              "prompt": "El título habla de un laberinto de los ____.",
+              "answer": "espíritus",
+              "acceptedAnswers": [
+                "espiritus"
+              ]
+            },
+            {
+              "id": "laberinto-4",
+              "type": "multi",
+              "prompt": "Selecciona personajes ligados a esta entrega.",
+              "options": [
+                "Alicia Gris",
+                "Daniel Sempere",
+                "Fermín",
+                "La Maga"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "laberinto-5",
+              "type": "multiple",
+              "prompt": "¿En qué año se publicó?",
+              "options": [
+                "2016",
+                "2001",
+                "1994",
+                "1967"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "laberinto-6",
+              "type": "boolean",
+              "prompt": "Es una novela de Pablo Neruda.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "laberinto-7",
+              "type": "complete",
+              "prompt": "La investigadora protagonista se llama Alicia ____.",
+              "answer": "Gris",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "laberinto-8",
+              "type": "multi",
+              "prompt": "Selecciona escenarios o motivos de la saga.",
+              "options": [
+                "Barcelona",
+                "Libros olvidados",
+                "Secretos familiares",
+                "Macondo"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ciudad-vapor",
+          "title": "La ciudad de vapor",
+          "year": 2020,
+          "background": "assets/backgrounds/ciudad-vapor.jpg",
+          "questions": [
+            {
+              "id": "vapor-1",
+              "type": "multiple",
+              "prompt": "¿Qué tipo de libro es La ciudad de vapor?",
+              "options": [
+                "Una recopilación de relatos",
+                "Una novela policial de Borges",
+                "Un poemario",
+                "Un manual escolar"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "vapor-2",
+              "type": "boolean",
+              "prompt": "El libro funciona como homenaje y epílogo al universo del cementerio.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "vapor-3",
+              "type": "complete",
+              "prompt": "Uno de los relatos más conocidos se titula Rosa de ____.",
+              "answer": "fuego",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "vapor-4",
+              "type": "multi",
+              "prompt": "Selecciona relatos incluidos en el volumen.",
+              "options": [
+                "Rosa de fuego",
+                "Gaudí en Manhattan",
+                "Blanca y el adiós",
+                "El Aleph"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "id": "vapor-5",
+              "type": "multiple",
+              "prompt": "¿En qué año se publicó?",
+              "options": [
+                "2020",
+                "2001",
+                "1993",
+                "1963"
+              ],
+              "correctIndex": 0
+            },
+            {
+              "id": "vapor-6",
+              "type": "boolean",
+              "prompt": "La ciudad de vapor es una novela de Isabel Allende.",
+              "options": [
+                "Verdadero",
+                "Falso"
+              ],
+              "correctIndex": 1
+            },
+            {
+              "id": "vapor-7",
+              "type": "complete",
+              "prompt": "El título habla de una ciudad de ____.",
+              "answer": "vapor",
+              "acceptedAnswers": []
+            },
+            {
+              "id": "vapor-8",
+              "type": "multi",
+              "prompt": "Selecciona rasgos del libro.",
+              "options": [
+                "Cuentos",
+                "Universo de Zafón",
+                "Barcelona literaria",
+                "Realismo militar de Lima"
+              ],
+              "correctIndexes": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
